@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "eve-ng": {
+      "command": "python",
+      "args": ["C:\\work\\eve-mcp\\eve_mcp.py"],
+      "env": {
+        "EVE_URL": "http://10.146.41.88",
+        "EVE_USER": "admin",
+        "EVE_PASS": "eve",
+        "EVE_VERIFY": "0"
+      }
+    }
+  }
+}
